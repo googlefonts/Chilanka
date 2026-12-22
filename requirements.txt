@@ -60,7 +60,7 @@ fontmake==3.7.1
     # via -r requirements.in
 fontmath==0.9.3
     # via fontmake
-fonttools[lxml,ufo,unicode]==4.42.1
+fonttools[lxml,ufo,unicode]==4.60.2
     # via
     #   axisregistry
     #   babelfont
@@ -86,9 +86,7 @@ fonttools[lxml,ufo,unicode]==4.42.1
 freetype-py==2.3.0
     # via fontbakery
 fs==2.4.16
-    # via
-    #   fontfeatures
-    #   fonttools
+    # via fontfeatures
 gflanguages==0.5.7
     # via
     #   fontbakery
@@ -206,7 +204,7 @@ uharfbuzz==0.37.3
     # via
     #   collidoscope
     #   vharfbuzz
-unicodedata2==15.1.0
+unicodedata2==18.0.0
     # via fonttools
 urllib3==2.0.5
     # via requests
